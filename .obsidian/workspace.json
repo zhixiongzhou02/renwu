@@ -1,0 +1,216 @@
+{
+  "main": {
+    "id": "bff9e9ffdf0dce6d",
+    "type": "split",
+    "children": [
+      {
+        "id": "b71dd3a670f558c2",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "dc57e98873d1896f",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "审批系统自然语言生成配置设计文档.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "审批系统自然语言生成配置设计文档"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "805da486d4de8547",
+    "type": "split",
+    "children": [
+      {
+        "id": "1924f029357a0339",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "3a6b9778f61d3976",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "文件列表"
+            }
+          },
+          {
+            "id": "c780caf04fd4c4fb",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "搜索"
+            }
+          },
+          {
+            "id": "b95ae8c8a611438d",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "书签"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "a5984618b480aef4",
+    "type": "split",
+    "children": [
+      {
+        "id": "efaa16bd81e03956",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "5adee6a629eb3a23",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "审批系统接口模型文档.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "审批系统接口模型文档 的反向链接列表"
+            }
+          },
+          {
+            "id": "386465cac2d6f4b1",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "审批系统接口模型文档.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "审批系统接口模型文档 的出链列表"
+            }
+          },
+          {
+            "id": "583a95f0028734e1",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "标签"
+            }
+          },
+          {
+            "id": "b1bf81ad01bb134c",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "添加笔记属性"
+            }
+          },
+          {
+            "id": "3a04256ebfc68b8e",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "审批系统接口模型文档.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "审批系统接口模型文档 的大纲"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:打开快速切换": false,
+      "graph:查看关系图谱": false,
+      "canvas:新建白板": false,
+      "daily-notes:打开/创建今天的日记": false,
+      "templates:插入模板": false,
+      "command-palette:打开命令面板": false,
+      "bases:新建数据库": false
+    }
+  },
+  "active": "dc57e98873d1896f",
+  "lastOpenFiles": [
+    "会议纪要/审批系统代码生成模板设计文档设计会议纪要-2026-04-16 23:31:45.md",
+    "审批系统代码生成模板设计文档.md",
+    "会议纪要/审批系统页面理解与审批汇总设计文档设计会议纪要-2026-04-16 23:28:24.md",
+    "审批系统页面理解与审批汇总设计文档.md",
+    "审批系统AI赋能总体设计文档.md",
+    "审批系统AI接入工作台PRD.md",
+    "审批系统ThriftCLI设计文档.md",
+    "审批系统接口模型文档.md",
+    "会议纪要/审批系统自然语言生成配置设计文档逐步输入输出补充会议纪要-2026-04-16 20:13:22.md",
+    "审批系统自然语言生成配置设计文档.md",
+    "审批系统模型文档.md",
+    "审批系统文档体系说明.md",
+    "会议纪要/审批系统AI赋能总体设计文档代码与页面流程图补充会议纪要-2026-04-16 19:33:54.md",
+    "会议纪要/审批系统AI赋能总体设计文档任务运行流程图补充会议纪要-2026-04-16 19:26:52.md",
+    "会议纪要/审批系统AI赋能总体设计文档服务架构图修正会议纪要-2026-04-16 19:21:35.md",
+    "会议纪要/审批系统AI赋能总体设计文档交互与架构图修正会议纪要-2026-04-16 17:43:31.md",
+    "会议纪要/审批系统AI赋能总体设计文档设计会议纪要-2026-04-16 17:26:41.md",
+    "会议纪要/审批系统文档体系说明设计会议纪要-2026-04-16 17:14:05.md",
+    "会议纪要/审批系统ThriftCLI设计会议纪要-2026-04-16 17:00:48.md",
+    "会议纪要/审批系统接口模型文档设计会议纪要-2026-04-16 16:48:56.md",
+    "会议纪要/审批系统模型补全与PRD同步修正会议纪要-2026-04-16 16:36:00.md",
+    "会议纪要/审批系统模型文档正文确认会议纪要-2026-04-16 16:25:05.md",
+    "会议纪要/审批系统AI内嵌页面能力边界修正会议纪要-2026-04-16 15:44:42.md",
+    "会议纪要/审批系统AI赋能收敛会议纪要-2026-04-16 15:17:01.md",
+    "会议纪要/审批系统AI接入工作台PRD讨论会议纪要-2026-04-16 15:34:50.md",
+    "会议纪要/审批系统AI赋能脑暴会议纪要-2026-04-16 15:00:00.md",
+    "会议纪要"
+  ]
+}
